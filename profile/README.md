@@ -40,6 +40,7 @@
 | `hps-plugin-notification`       | ✅ 运维/系统通知引擎（与 Email 并列），事件 Handler → Intent → 多通道派发；首期飞书（一 App 多群）+ Admin 配置。        |
 | `hps-plugin-token-active-order` | ✅ 客户端订单服务器端流程执行的基础机制，支持通过 token 参数调用订单相关服务端逻辑。                                       |
 | `hps-plugin-limit-rate`         | Shop API 固定窗口限速执行层，支持分层/API 产品配额、黑白名单、用量统计与违规告警。                                     |
+| `hps-plugin-ops-monitor`        | ✅ L1 主机/进程/PM2 运维快照，可选 Redis 心跳与 `/ops/readyz`，Admin 运维监控面板。                                |
 
 
 ### 🏛️ Hub Base（基础免费库，对外开放）✅
