@@ -1,5 +1,7 @@
 # Vendure Plugins Platform 分类总览
 
+**中文** | [English](./README.en.md)
+
 ## 主题与项目组命名总表
 
 
