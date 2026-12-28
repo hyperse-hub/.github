@@ -21,6 +21,7 @@
 | Hub Report  | `hub-report`  | 数据报表组     | Reporting, metrics, analytics, and business insights.               |
 | Hub Support | `hub-support` | 客服支持组     | Customer support, service operations, and risk handling tools.      |
 | Hub Glass   | `hub-glass`   | 眼镜业务组     | Vertical solutions for optical and eyewear commerce.                |
+| Hub Goofish | `hub-goofish` | 闲鱼渠道组     | Goofish/Xianyu channel kernel: multi-store accounts, featureCode bindings, checkout OPEN_API for payment-goofish. |
 
 
 ## 一、Platform Layer（平台层）
@@ -97,6 +98,8 @@
 | `hps-plugin-payment-core`   | ✅ 支付能力核心抽象。                  |
 | `hps-plugin-payment-paypal` | ✅ PayPal 支付集成。               |
 | `hps-plugin-payment-stripe` | ✅ Stripe 支付集成。               |
+| `hps-plugin-payment-shouqianba` | ✅ 收钱吧（Shouqianba）一次性支付集成，支持预下单（QR/WAP）、异步回调验签结算与退款查询。 |
+| `hps-plugin-payment-zpay`   | ✅ ZPAY / 易支付一次性支付集成，支持创建支付意图、MD5 验签回调结算与退款/订单查询。 |
 | `hps-plugin-reward-points`  | ✅ 积分奖励体系能力。                  |
 | `hps-plugin-digital-card`   | 数字卡券/礼品卡能力。                  |
 | `hps-plugin-invoice`        | ✅ 订单账单与发票生成能力，支持客户下载与开票数据管理。 |
@@ -153,6 +156,7 @@
 | `hps-plugin-email-marketing` | ✅ 营销邮件模板管理与批量发送能力。                               |
 | `hps-plugin-points-shop`     | 积分兑换商城，支持积分兑换、购买、兑换券与特殊商品购买。                     |
 | `hps-plugin-reward-referral` | ✅ 邀请与推荐奖励能力。                                     |
+| `hps-plugin-promoter`        | ✅ 推广分销：推广码、成交归因与佣金结算。                            |
 | `hps-plugin-affiliate`       | ✅ 联盟推广计划能力，支持订单归因、Facet 分佣、推广员等级、冻结结算与提现。        |
 | `hps-plugin-membership`      | ✅ 专属奖励会员等级体系，按年度消费判定 tier、保级降级与积分倍率加成。           |
 | `hps-plugin-ugc`             | 用户创作内容能力，支持活动市场、任务领取、奖励获取与内容审核。                  |
@@ -166,7 +170,7 @@
 | Package                | 说明                       |
 | ---------------------- | ------------------------ |
 | `hps-plugin-metrics`   | ✅ 销售指标图表与报表展示能力。         |
-| `hps-plugin-reporting` | 成本、价格、利润及日销售、月销售等经营数据计算。 |
+| `hps-plugin-bookkeeping` | ✅ 项目记账、收支流水、月度订单导入与分红结算。 |
 
 
 ### 🎫 Hub Support（客户支持）✅
@@ -189,5 +193,18 @@
 | `glass-plugin-dimension`    | ✅ 眼镜尺寸管理能力。                                     |
 | `glass-plugin-lens-flow`    | ✅ 镜片相关业务能力。                                     |
 | `glass-plugin-lens-process` | ✅ 镜片加工履约能力，支持审单、外采订片、加工组装与合作方管理。 |
+| `glass-plugin-cart-addons`  | ✅ 眼镜购物车附加项（眼镜盒、挂链、眼镜布、加工费等）与独立配件商品能力。 |
+| `glass-plugin-finance`      | ✅ 通用财务能力：可插拔成本策略、营销费用、订单财务快照与日/月末 P&L（从 hub-report 迁移至 hub-glass）。 |
+| `glass-plugin-social-style` | ✅ 海外社媒眼镜图片包生成：人设图上传管理、AI 佩戴图生成与本地拼图合成。 |
+| `glass-kezvor`              | ✅ Hub Glass 主应用（私有）：集成 Hub Glass 插件族的完整眼镜业务应用。 |
+
+
+### 🐟 Hub Goofish（闲鱼渠道）✅
+
+
+| Package                        | 说明                                                                    |
+| ------------------------------ | --------------------------------------------------------------------- |
+| `hps-plugin-goofish`           | ✅ 闲鱼 / Goofish 渠道内核：店铺配置、多账号登录、商品绑定、结账 OPEN_API 与 Admin 分组 UI。 |
+| `hps-goofish-protocol-sidecar` | ✅ 闲鱼协议独立 HTTP sidecar 服务（memory / mtop 后端），供 Goofish 插件协议适配器调用。 |
 
 

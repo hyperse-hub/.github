@@ -21,6 +21,7 @@
 | Hub Report  | `hub-report`  | 数据报表组             | Reporting, metrics, analytics, and business insights.               |
 | Hub Support | `hub-support` | 客服支持组             | Customer support, service operations, and risk handling tools.      |
 | Hub Glass   | `hub-glass`   | 眼镜业务组             | Vertical solutions for optical and eyewear commerce.                |
+| Hub Goofish | `hub-goofish` | 闲鱼渠道组             | Goofish/Xianyu channel kernel: multi-store accounts, featureCode bindings, checkout OPEN_API for payment-goofish. |
 
 
 ## 1. Platform Layer
@@ -97,6 +98,8 @@
 | `hps-plugin-payment-core`   | ✅ Core payment abstractions.                                                    |
 | `hps-plugin-payment-paypal` | ✅ PayPal payment integration.                                                   |
 | `hps-plugin-payment-stripe` | ✅ Stripe payment integration.                                                   |
+| `hps-plugin-payment-shouqianba` | ✅ Shouqianba one-time payment integration: precreate (QR/WAP), signed webhook settlement, and refund/query. |
+| `hps-plugin-payment-zpay`   | ✅ ZPAY / epay one-time payment integration: payment intents, MD5-signed webhook settlement, and refund/order query. |
 | `hps-plugin-reward-points`  | ✅ Reward points system.                                                         |
 | `hps-plugin-digital-card`   | Digital cards / gift cards.                                                      |
 | `hps-plugin-invoice`        | ✅ Order billing and invoice generation, with customer download and invoice data management. |
@@ -154,6 +157,7 @@
 | `hps-plugin-points-shop`     | Points redemption shop: redeem points, purchase, coupons, and special-item buying.                               |
 | `hps-plugin-reward-referral` | ✅ Invite / referral rewards.                                                                                    |
 | `hps-plugin-affiliate`       | ✅ Affiliate program: order attribution, Facet commissions, promoter tiers, frozen settlement, and withdrawals. |
+| `hps-plugin-promoter`        | ✅ Promoter distribution: promotion codes, deal attribution, and commission settlement.                          |
 | `hps-plugin-membership`      | ✅ Membership tiers by annual spend, with keep/downgrade rules and points multipliers.                           |
 | `hps-plugin-ugc`             | User-generated content: campaign marketplace, task claims, rewards, and content moderation.                      |
 | `hps-plugin-feed`            | ✅ Standard product feeds for Facebook/Meta and Google ads.                                                      |
@@ -166,7 +170,7 @@
 | Package                | Description                                                                      |
 | ---------------------- | -------------------------------------------------------------------------------- |
 | `hps-plugin-metrics`   | ✅ Sales metrics charts and report views.                                        |
-| `hps-plugin-reporting` | Cost, price, profit, and daily/monthly sales business calculations.              |
+| `hps-plugin-bookkeeping` | ✅ Project bookkeeping, income/expense ledger, monthly order import, and profit distribution settlement. |
 
 
 ### 🎫 Hub Support (Customer Support) ✅
@@ -189,3 +193,16 @@
 | `glass-plugin-dimension`    | ✅ Eyewear size/dimension management.                                                        |
 | `glass-plugin-lens-flow`    | ✅ Lens-related business flows.                                                              |
 | `glass-plugin-lens-process` | ✅ Lens processing fulfillment: order review, external lens ordering, assembly, and partner management. |
+| `glass-plugin-cart-addons`  | ✅ Eyewear cart add-ons (glasses case, chain, cloth, processing fee, etc.) and independent accessory products. |
+| `glass-plugin-finance`      | ✅ Generic finance: pluggable cost strategies, marketing expenses, order finance snapshots, and daily/monthly P&L (moved from hub-report). |
+| `glass-plugin-social-style` | ✅ Overseas social media image pack generation: persona image management, AI wear-photo generation, and local collage composition. |
+| `glass-kezvor`              | ✅ Hub Glass main app (private): full eyewear business app integrating the Hub Glass plugin suite. |
+
+
+### 🐟 Hub Goofish (Goofish/Xianyu Channel) ✅
+
+
+| Package                        | Description                                                                                                  |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| `hps-plugin-goofish`           | ✅ Goofish/Xianyu channel kernel: multi-store accounts, featureCode bindings, checkout OPEN_API, and Admin group UI. |
+| `hps-goofish-protocol-sidecar` | ✅ Standalone HTTP protocol sidecar (memory/mtop backends) consumed by the Goofish plugin protocol adapter. |
